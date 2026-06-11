@@ -26,7 +26,7 @@ pinout:
   # Inputs
   ui[0]: "EN_BIAS_1P2V"
   ui[1]: "EN_CTRL_1P2V"
-  ui[2]: "VC_PULL_DOWN"
+  ui[2]: "FORCE_EXT_REF"
   ui[3]: "SS_BYPASS_EXT"
   ui[4]: "THWN"
   ui[5]: "SR_COMMIT"
